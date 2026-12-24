@@ -53,11 +53,24 @@ The main objective is to understand late shipments, compare shipping company per
 
 ## Project Structure
 
-```text
 Northwind_Order_Fulfilment_Analysis/
 │
 ├── README.md
+│
+├── Database/
+│   └── northwind_database_setup.sql
+│
 ├── SQL/
+│   ├── CORE/
+│   │   └── core.sql
+│   │
+│   ├── STANDARD/
+│   │   └── standard.sql
+│   │
+│   ├── ADVANCED/
+│   │   ├── advanced.sql
+│   │   └── order_fulfilment.xlsx
+│   │
 │   └── northwind_analysis.sql
 │
 └── Results/
