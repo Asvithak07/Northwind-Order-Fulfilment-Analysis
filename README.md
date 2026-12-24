@@ -52,8 +52,8 @@ The main objective is to understand late shipments, compare shipping company per
 - Investigate categories and shippers with higher delay rates.
 
 ## Project Structure
-...
 
+```text
 Northwind_Order_Fulfilment_Analysis/
 │
 ├── README.md
@@ -77,8 +77,9 @@ Northwind_Order_Fulfilment_Analysis/
 └── Results/
     ├── results_and_findings.md
     └── results_and_findings.pdf
-    
 ```
+│
+
 
 ## Conclusion
 
